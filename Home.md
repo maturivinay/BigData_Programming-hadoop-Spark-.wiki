@@ -2,7 +2,7 @@ Welcome to the BigData_Programming-hadoop-Spark- wiki!
 
 # Word Count for counting the number of even and odd numbers..
 
-## Logic In Reduce
+## Logic In Reducer
 ############################################################################################################## 
 package com.wordcount;
 
@@ -82,7 +82,7 @@ public class WordCount {
 
 I have made an logic in the reducer where the even or odd is found out and the respective count will be icreased and finally the odd and even output will be displayed according to the count.
 
-## Logic in Reducer....
+## Logic in Mapper....
 
  public static class TokenizerMapper
           extends Mapper<Object, Text, Text, IntWritable>{
