@@ -7,7 +7,7 @@
 
 ![](https://github.com/maturivinay/BigData_Programming-hadoop-Spark-/blob/master/ICP_5_spark/Documentation/schemas_of_dataframes.PNG)
 
-### Full info of the dataframes are as follows
+### Full info of the data frames are as follows
 
 ![](https://github.com/maturivinay/BigData_Programming-hadoop-Spark-/blob/master/ICP_5_spark/Documentation/full_info.PNG)
 
@@ -18,3 +18,5 @@ Outdegree of top 5 data is as follows
 
 ![](https://github.com/maturivinay/BigData_Programming-hadoop-Spark-/blob/master/ICP_5_spark/Documentation/outdegree.PNG)
 
+### Graphs are generated in the output as follows.
+![](https://github.com/maturivinay/BigData_Programming-hadoop-Spark-/blob/master/ICP_5_spark/Documentation/graphs.PNG)
